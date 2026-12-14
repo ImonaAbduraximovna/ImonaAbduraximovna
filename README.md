@@ -17,4 +17,4 @@ I'm a Java developer and teacher from Tashkent. I build Telegram bots and web ap
 #### Get in touch
 
 Open to freelance work: Telegram bots, landing pages, small web apps and Java backends.
-Telegram: Telegram: [@CEO_UNICORN](https://t.me/CEO_UNICORN)
+Telegram: [@CEO_UNICORN](https://t.me/CEO_UNICORN)
