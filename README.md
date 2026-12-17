@@ -13,6 +13,7 @@ I'm a Java developer and teacher from Tashkent. I build Telegram bots and web ap
 | [Ledger](https://github.com/ImonaAbduraximovna/Ledger) | Monthly budget tracker with spending pace, category breakdown and CSV import/export | [Live demo](https://imonaabduraximovna.github.io/Ledger/) |
 | [Tidewater Tea Co.](https://github.com/ImonaAbduraximovna/tidewater) | Storefront SPA: catalog filters, product pages, cart drawer, validated checkout | [Live demo](https://imonaabduraximovna.github.io/tidewater/) |
 | [Sprintboard](https://github.com/ImonaAbduraximovna/sprintboard) | Kanban board with WIP limits, due dates, drag and drop, keyboard control, dark mode | [Live demo](https://imonaabduraximovna.github.io/sprintboard/) |
+| [Telegram Chat Archiver](https://github.com/ImonaAbduraximovna/telegram-chat-archiver) | Bot that archives group messages, edits, members and media to PostgreSQL in real time, with exactly-once offsets and full-text search | Java, Bot API |
 | [Telegram Order Bot](https://github.com/ImonaAbduraximovna/telegram-order-bot) | Ordering bot for cafes and shops. Pure Java, no dependencies, CSV order log | |
 | [ozlikka-qaytish](https://github.com/ImonaAbduraximovna/ozlikka-qaytish) | Website for a wellness retreat | |
 
