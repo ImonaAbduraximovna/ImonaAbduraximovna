@@ -17,4 +17,11 @@ I'm a Java developer and teacher from Tashkent. I build Telegram bots and web ap
 #### Get in touch
 
 Open to freelance work: Telegram bots, landing pages, small web apps and Java backends.
+
+You can order directly on Fiverr:
+
+- [Custom Telegram bot for orders and bookings](https://www.fiverr.com/iymonaadhamjano/build-a-custom-telegram-bot-for-orders-and-bookings)
+- [Responsive landing page in HTML, CSS and JavaScript](https://www.fiverr.com/iymonaadhamjano/build-a-responsive-landing-page-with-html-css-and-javascript)
+- [Custom web app, dashboard or tracker in JavaScript](https://www.fiverr.com/iymonaadhamjano/build-a-custom-web-app-dashboard-or-tracker-in-javascript)
+
 Telegram: [@CEO_UNICORN](https://t.me/CEO_UNICORN)
