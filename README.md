@@ -2,12 +2,14 @@
 
 I'm a Java developer and teacher from Tashkent. I build Telegram bots and web apps for small businesses: ordering, bookings, dashboards, the tools that save people a few hours every week.
 
-**What I work with:** Java, JavaScript, HTML/CSS, Kotlin, Telegram Bot API, REST APIs, Git.
+**What I work with:** Java, Spring Boot, PostgreSQL, JavaScript, HTML/CSS, Kotlin, Telegram Bot API, REST APIs, Git.
 
 #### Projects
 
 | Project | What it is | |
 |---|---|---|
+| [Clinic Hub](https://github.com/ImonaAbduraximovna/clinic-hub) | Clinic backend: doctors' schedules, booking with no double bookings (PostgreSQL exclusion constraints), visits, invoices, JWT roles. Spring Boot 3, Testcontainers | Java backend |
+| [Edu Center CRM](https://github.com/ImonaAbduraximovna/edu-center-crm) | Training center backend: clash-free timetable, seat limits, attendance, prorated tuition, debtors, teacher payroll. Spring Boot 3, PostgreSQL | Java backend |
 | [Ledger](https://github.com/ImonaAbduraximovna/Ledger) | Monthly budget tracker with spending pace, category breakdown and CSV import/export | [Live demo](https://imonaabduraximovna.github.io/Ledger/) |
 | [Tidewater Tea Co.](https://github.com/ImonaAbduraximovna/tidewater) | Storefront SPA: catalog filters, product pages, cart drawer, validated checkout | [Live demo](https://imonaabduraximovna.github.io/tidewater/) |
 | [Sprintboard](https://github.com/ImonaAbduraximovna/sprintboard) | Kanban board with WIP limits, due dates, drag and drop, keyboard control, dark mode | [Live demo](https://imonaabduraximovna.github.io/sprintboard/) |
